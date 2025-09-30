@@ -1,0 +1,175 @@
+13:46:41.372 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.377 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+13:46:41.379 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.379 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.380 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.380 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.382 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.382 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.390 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+13:46:41.401 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+13:46:41.403 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.403 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.404 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.404 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.405 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.405 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.408 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.409 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.409 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.410 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.413 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.413 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.413 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.413 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.415 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+13:46:41.416 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.417 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.418 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.418 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:46:41.418 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:46:41.427 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\AppData\Local\Temp\testng-eclipse--1511930311\testng-customsuite.xml
+
+13:46:41.453 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+13:46:46.485 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+13:46:46.673 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+13:46:47.123 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+13:46:47.127 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+13:46:49.637 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+13:46:49.637 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+13:46:50.329 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@552ed807: 160 ms
+13:46:50.333 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@66153688: 0 ms
+13:46:50.353 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3730ab42: 20 ms
+13:46:50.363 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@1cb7936c: 10 ms
+13:46:50.388 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@47ad69f7: 25 ms
+13:46:50.388 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@2b917fb0: 0 ms
+15:29:54.751 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+15:29:59.940 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:30:00.099 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:30:00.482 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:30:00.485 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:30:15.056 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:30:15.059 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:30:35.135 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+15:30:41.892 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:30:42.062 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:30:42.541 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:30:42.544 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:30:44.274 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:30:44.276 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:31:35.692 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+15:31:43.365 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:31:43.498 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:31:44.112 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:31:44.116 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:31:45.545 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:31:45.554 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:32:18.793 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+15:32:23.664 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:32:23.810 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:32:24.898 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:32:24.900 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:32:26.539 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:32:26.542 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:39:33.865 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\crossbrowser.xml
+
+15:39:38.081 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:39:38.221 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:39:38.635 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:39:38.638 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:39:39.957 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:39:39.965 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:39:44.218 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:39:44.346 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:39:44.967 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:39:44.969 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:39:46.718 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:39:46.718 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:40:33.353 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:40:33.488 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:40:33.886 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:40:33.886 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:40:35.310 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:40:35.310 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:44:17.175 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\crossbrowser.xml
+
+15:44:22.704 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:44:23.085 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:44:23.271 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:44:23.391 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:44:24.495 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:44:24.505 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:44:24.767 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:44:24.768 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:44:27.962 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:44:27.966 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:44:28.025 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:44:28.026 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:44:28.991 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:44:29.122 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:44:29.889 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:44:29.890 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:44:32.298 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:44:32.298 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:58:54.495 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\crossbrowser.xml
+
+15:58:58.846 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:58:58.992 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:58:59.087 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:58:59.163 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:58:59.918 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:58:59.923 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:59:00.004 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:59:00.006 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:59:04.766 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:59:04.769 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:59:04.776 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:59:04.777 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+15:59:06.397 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+15:59:06.549 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+15:59:07.267 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+15:59:07.268 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+15:59:10.905 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+15:59:10.905 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+16:30:23.456 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+16:34:42.845 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+16:34:49.662 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Started>TC001_AccountRegistrationPage*****
+16:34:49.867 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on my account link
+16:34:50.372 [main] INFO  testCases.TC001_AccountRegistrationPage - CLick on register link
+16:34:50.374 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details
+16:34:52.382 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expectation message..
+16:34:52.389 [main] INFO  testCases.TC001_AccountRegistrationPage - ****Finished>TC001_AccountRegistrationPage*****
+20:10:29.893 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+20:10:35.819 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+20:12:37.554 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+20:12:42.518 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+20:15:28.237 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+20:15:31.874 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+20:15:33.619 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****
+20:17:57.053 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+20:18:02.033 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+20:18:04.113 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****

@@ -1,0 +1,8 @@
+13:18:13.837 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+13:18:14.140 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+13:18:14.813 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+13:18:14.852 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+13:18:16.734 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+13:18:16.734 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+13:18:19.078 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+13:18:21.049 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****

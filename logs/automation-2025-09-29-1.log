@@ -1,0 +1,104 @@
+11:26:34.959 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\grouping.xml
+
+11:28:12.002 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\grouping.xml
+
+11:28:19.464 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+11:28:19.666 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+11:28:20.504 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+11:28:20.510 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+11:28:22.867 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+11:28:22.875 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+11:28:27.091 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+11:28:29.381 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****
+11:29:07.519 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\grouping.xml
+
+11:29:12.555 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+11:29:12.799 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+11:29:13.229 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+11:29:13.232 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+11:29:15.157 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+11:29:15.164 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+11:29:19.932 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+11:29:25.220 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****
+11:38:36.567 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\grouping.xml
+
+11:38:40.817 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+11:38:40.960 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+11:38:41.528 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+11:38:41.531 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+11:38:43.540 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+11:38:43.548 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+11:38:47.505 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+11:38:49.583 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****
+16:52:38.922 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\grouping.xml
+
+16:52:47.086 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+16:52:47.316 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+16:52:48.058 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+16:52:48.066 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+16:52:50.618 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+16:52:50.624 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+16:52:54.266 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+16:52:56.524 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****
+17:00:13.465 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\master.xml
+
+17:00:18.475 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+17:00:18.656 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+17:00:19.456 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+17:00:19.461 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+17:00:22.195 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+17:00:22.201 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+17:00:26.061 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+17:00:28.365 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****
+17:09:22.043 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\grouping.xml
+
+17:09:27.036 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+17:09:27.193 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+17:09:28.189 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+17:09:28.192 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+17:09:30.796 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+17:09:30.806 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+17:09:35.679 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+17:09:37.694 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****
+17:16:25.568 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\grouping.xml
+
+17:16:29.397 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+17:16:29.485 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+17:16:29.966 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+17:16:29.968 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+17:16:31.395 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+17:16:31.397 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+17:16:35.454 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+17:38:50.254 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\grouping.xml
+
+17:38:55.148 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+17:38:55.226 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+17:38:55.673 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+17:38:55.674 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+17:38:57.256 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+17:38:57.258 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+17:39:00.220 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+17:50:21.499 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\grouping.xml
+
+17:50:25.225 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Started>TC001_AccountRegistrationPage*****
+17:50:25.347 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on my account link
+17:50:25.846 [main] INFO  testCases.TC001_AccountRegistrationTest - CLick on register link
+17:50:25.849 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+17:50:27.392 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expectation message..
+17:50:27.393 [main] INFO  testCases.TC001_AccountRegistrationTest - ****Finished>TC001_AccountRegistrationPage*****
+17:50:31.121 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+18:03:10.822 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpencartV122\test-output\testng-failed.xml
+
+18:03:15.891 [main] INFO  testCases.TC002_LoginTest - **Starting TC002_LoginTest application****
+18:03:17.502 [main] INFO  testCases.TC002_LoginTest - **Finishing TC002_LoginTest application****
